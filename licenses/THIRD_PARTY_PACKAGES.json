@@ -1,7 +1,7 @@
 [
   {
     "name": "@babel/runtime",
-    "version": "8.0.8",
+    "version": "8.1.8",
     "license": "MIT",
     "repository": {
       "type": "git",
@@ -9,12 +9,12 @@
       "directory": "packages/babel-runtime"
     },
     "licenseFiles": [
-      "npm/@babel__runtime-8.0.8/LICENSE"
+      "npm/@babel__runtime-8.1.8/LICENSE"
     ]
   },
   {
     "name": "@base-ui/react",
-    "version": "1.9.0",
+    "version": "1.10.0",
     "license": "MIT",
     "repository": {
       "type": "git",
@@ -22,12 +22,12 @@
       "directory": "packages/react"
     },
     "licenseFiles": [
-      "npm/@base-ui__react-1.9.0/LICENSE"
+      "npm/@base-ui__react-1.10.0/LICENSE"
     ]
   },
   {
     "name": "@base-ui/utils",
-    "version": "0.5.0",
+    "version": "0.6.0",
     "license": "MIT",
     "repository": {
       "type": "git",
@@ -35,32 +35,32 @@
       "directory": "packages/utils"
     },
     "licenseFiles": [
-      "npm/@base-ui__utils-0.5.0/LICENSE"
+      "npm/@base-ui__utils-0.6.0/LICENSE"
     ]
   },
   {
     "name": "@electron-internal/extract-zip",
-    "version": "1.0.6",
+    "version": "1.0.11",
     "license": "MIT",
     "repository": {
       "url": "https://github.com/electron/extract-zip"
     },
     "licenseFiles": [
-      "npm/@electron-internal__extract-zip-1.0.6/LICENSE"
+      "npm/@electron-internal__extract-zip-1.0.11/LICENSE"
     ]
   },
   {
     "name": "@electron/get",
-    "version": "5.1.0",
+    "version": "5.1.1",
     "license": "MIT",
     "repository": "https://github.com/electron/get",
     "licenseFiles": [
-      "npm/@electron__get-5.1.0/LICENSE"
+      "npm/@electron__get-5.1.1/LICENSE"
     ]
   },
   {
     "name": "@floating-ui/core",
-    "version": "1.8.0",
+    "version": "1.8.1",
     "license": "MIT",
     "repository": {
       "type": "git",
@@ -68,12 +68,12 @@
       "directory": "packages/core"
     },
     "licenseFiles": [
-      "npm/@floating-ui__core-1.8.0/LICENSE"
+      "npm/@floating-ui__core-1.8.1/LICENSE"
     ]
   },
   {
     "name": "@floating-ui/dom",
-    "version": "1.8.0",
+    "version": "1.8.1",
     "license": "MIT",
     "repository": {
       "type": "git",
@@ -81,12 +81,12 @@
       "directory": "packages/dom"
     },
     "licenseFiles": [
-      "npm/@floating-ui__dom-1.8.0/LICENSE"
+      "npm/@floating-ui__dom-1.8.1/LICENSE"
     ]
   },
   {
     "name": "@floating-ui/react-dom",
-    "version": "2.1.9",
+    "version": "2.1.10",
     "license": "MIT",
     "repository": {
       "type": "git",
@@ -94,12 +94,12 @@
       "directory": "packages/react-dom"
     },
     "licenseFiles": [
-      "npm/@floating-ui__react-dom-2.1.9/LICENSE"
+      "npm/@floating-ui__react-dom-2.1.10/LICENSE"
     ]
   },
   {
     "name": "@floating-ui/utils",
-    "version": "0.2.12",
+    "version": "0.2.13",
     "license": "MIT",
     "repository": {
       "type": "git",
@@ -107,12 +107,12 @@
       "directory": "packages/utils"
     },
     "licenseFiles": [
-      "npm/@floating-ui__utils-0.2.12/LICENSE"
+      "npm/@floating-ui__utils-0.2.13/LICENSE"
     ]
   },
   {
     "name": "@fontsource-variable/manrope",
-    "version": "5.3.0",
+    "version": "5.3.2",
     "license": "OFL-1.1",
     "repository": {
       "type": "git",
@@ -120,12 +120,12 @@
       "directory": "fonts/variable/manrope"
     },
     "licenseFiles": [
-      "npm/@fontsource-variable__manrope-5.3.0/LICENSE"
+      "npm/@fontsource-variable__manrope-5.3.2/LICENSE"
     ]
   },
   {
     "name": "@types/node",
-    "version": "24.19.2",
+    "version": "24.19.5",
     "license": "MIT",
     "repository": {
       "type": "git",
@@ -133,7 +133,7 @@
       "directory": "types/node"
     },
     "licenseFiles": [
-      "npm/@types__node-24.19.2/LICENSE"
+      "npm/@types__node-24.19.5/LICENSE"
     ]
   },
   {
@@ -172,11 +172,11 @@
   },
   {
     "name": "electron",
-    "version": "44.11.5",
+    "version": "44.13.4",
     "license": "MIT",
     "repository": "https://github.com/electron/electron",
     "licenseFiles": [
-      "npm/electron-44.11.5/LICENSE"
+      "npm/electron-44.13.4/LICENSE"
     ]
   },
   {
@@ -215,23 +215,23 @@
   },
   {
     "name": "graceful-fs",
-    "version": "4.2.11",
-    "license": "ISC",
+    "version": "4.2.12",
+    "license": "BlueOak-1.0.0",
     "repository": {
       "type": "git",
       "url": "https://github.com/isaacs/node-graceful-fs"
     },
     "licenseFiles": [
-      "npm/graceful-fs-4.2.11/LICENSE"
+      "npm/graceful-fs-4.2.12/LICENSE.md"
     ]
   },
   {
     "name": "js-yaml",
-    "version": "4.3.2",
+    "version": "4.3.3",
     "license": "MIT",
     "repository": "nodeca/js-yaml",
     "licenseFiles": [
-      "npm/js-yaml-4.3.2/LICENSE"
+      "npm/js-yaml-4.3.3/LICENSE"
     ]
   },
   {
@@ -273,7 +273,7 @@
   },
   {
     "name": "lucide-react",
-    "version": "1.79.0",
+    "version": "1.98.0",
     "license": "ISC",
     "repository": {
       "type": "git",
@@ -281,7 +281,7 @@
       "directory": "packages/lucide-react"
     },
     "licenseFiles": [
-      "npm/lucide-react-1.79.0/LICENSE"
+      "npm/lucide-react-1.98.0/LICENSE"
     ]
   },
   {
@@ -333,26 +333,26 @@
   },
   {
     "name": "reselect",
-    "version": "5.3.0",
+    "version": "5.4.0",
     "license": "MIT",
     "repository": {
       "type": "git",
       "url": "https://github.com/reduxjs/reselect.git"
     },
     "licenseFiles": [
-      "npm/reselect-5.3.0/LICENSE"
+      "npm/reselect-5.4.0/LICENSE"
     ]
   },
   {
     "name": "sax",
-    "version": "1.6.1",
+    "version": "1.8.1",
     "license": "BlueOak-1.0.0",
     "repository": {
       "type": "git",
       "url": "git+ssh://git@github.com/isaacs/sax-js.git"
     },
     "licenseFiles": [
-      "npm/sax-1.6.1/LICENSE.md"
+      "npm/sax-1.8.1/LICENSE.md"
     ]
   },
   {
@@ -370,26 +370,14 @@
   },
   {
     "name": "semver",
-    "version": "7.7.4",
+    "version": "7.8.6",
     "license": "ISC",
     "repository": {
       "type": "git",
       "url": "git+https://github.com/npm/node-semver.git"
     },
     "licenseFiles": [
-      "npm/semver-7.7.4/LICENSE"
-    ]
-  },
-  {
-    "name": "semver",
-    "version": "7.8.5",
-    "license": "ISC",
-    "repository": {
-      "type": "git",
-      "url": "git+https://github.com/npm/node-semver.git"
-    },
-    "licenseFiles": [
-      "npm/semver-7.8.5/LICENSE"
+      "npm/semver-7.8.6/LICENSE"
     ]
   },
   {

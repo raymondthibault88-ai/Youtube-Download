@@ -5,20 +5,20 @@ const { downloadGitHubAsset, verifyFileHash } = require('./services/verified-dow
 
 const ensureBinaryPromises = new Map();
 
-const RELEASE_VERSION = '2026.11.23';
+const RELEASE_VERSION = '2026.12.12';
 const RELEASE_BASE = `https://github.com/yt-dlp/yt-dlp/releases/download/${RELEASE_VERSION}`;
 const BINARIES_BY_PLATFORM = {
   win32: {
     name: 'yt-dlp.exe',
-    sha256: '622ed48023cac1daa52a3bf3a6ac38f03514de214b5f0fa069389fd0f6d17e5c'
+    sha256: '4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6'
   },
   darwin: {
     name: 'yt-dlp_macos',
-    sha256: '57654854886d0398a798895aadf5173e2749fbb5e249b9f3728022ab376e11fb'
+    sha256: '1f5896e8d8f6a29c97ce1b9831923284cbe852d086a52b9d7286065e5bbed619'
   },
   linux: {
     name: 'yt-dlp',
-    sha256: 'e8665ed64d6b9172773e812f891fb707a0cb1ee8d9ef4fc1acb00cabee4c5256'
+    sha256: '64dc23fcd1838b1c085d20b4e60c63add7d8847f93348f58f28dc91ddf9a07cf'
   }
 };
 

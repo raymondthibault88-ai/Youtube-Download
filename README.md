@@ -1,6 +1,10 @@
-# YouTube Downloader V5.1.3
+# YouTube Downloader V5.1.8
 
 Application Electron 44 + React 19 pour télécharger une vidéo YouTube ou convertir un fichier local en MP4 H.264/AAC compatible QuickTime et Dartfish.
+
+## Maintenance V5.1.8
+
+Cette version intègre Electron 44.13.4 et yt-dlp 2026.12.12. Elle met à jour les dépendances de l’interface et corrige des alertes de sécurité dans les bibliothèques de mise à jour et de compilation. FFmpeg reste en version 9.0.2.
 
 ## Maintenance V5.1.3
 
@@ -176,7 +180,7 @@ Sans ces identifiants, un DMG local non notarisé peut être produit sur macOS. 
 
 ## Dépendances binaires
 
-- yt-dlp 2026.11.23 est téléchargé au premier lancement sur des hôtes GitHub HTTPS. L’application vérifie son empreinte SHA-256 et affiche la version épinglée.
+- yt-dlp 2026.12.12 est téléchargé au premier lancement sur des hôtes GitHub HTTPS. L’application vérifie son empreinte SHA-256 et affiche la version épinglée.
 - FFmpeg 9.0.2 est intégré au paquet pour l’architecture cible. Le script de préparation vérifie les empreintes SHA-256 de l’archive et de l’exécutable. L’application teste l’encodeur matériel avant la conversion et utilise libx264 en secours.
 
 ## Légal

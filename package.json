@@ -1,6 +1,6 @@
 {
   "name": "youtube-downloader-desktop",
-  "version": "5.1.7",
+  "version": "5.1.8",
   "description": "Téléchargez et convertissez vos vidéos en MP4 simplement, sur Windows et macOS",
   "main": "electron/main.cjs",
   "author": "",
@@ -39,39 +39,49 @@
     "dist:win": "npm run verify && electron-builder --win --publish never"
   },
   "dependencies": {
-    "@base-ui/react": "^1.9.0",
-    "@fontsource-variable/manrope": "^5.3.0",
+    "@base-ui/react": "^1.10.0",
+    "@fontsource-variable/manrope": "^5.3.2",
     "electron-updater": "^6.8.11",
-    "lucide-react": "^1.61.0"
+    "lucide-react": "^1.98.0"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
-    "@electron/notarize": "^3.1.1",
+    "@axe-core/playwright": "^4.14.1",
+    "@electron/notarize": "^3.1.2",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.64.1",
-    "@types/node": "^24.19.2",
-    "@types/react": "^19.3.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "concurrently": "^10.0.5",
-    "electron": "^44.9.3",
+    "@vitejs/plugin-react": "^6.4.0",
+    "concurrently": "^10.1.0",
+    "electron": "^44.13.4",
     "electron-builder": "^26.18.0",
-    "eslint": "^10.13.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "globals": "^17.13.0",
-    "js-yaml": "5.5.0",
-    "prettier": "3.10.1",
+    "globals": "^17.15.1",
+    "js-yaml": "5.6.2",
+    "prettier": "3.10.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.72.0",
-    "vite": "^8.3.5",
+    "typescript-eslint": "^8.79.0",
+    "vite": "^8.4.6",
     "wait-on": "^9.5.1"
   },
   "overrides": {
     "flatted": "^3.4.2",
     "minimatch": "^3.1.5",
-    "@electron/get": "^5.1.0"
+    "@electron/get": "^5.1.0",
+    "app-builder-lib": {
+      "semver": "^7.8.6",
+      "tar": "^8.2.3"
+    },
+    "node-gyp": {
+      "tar": "^8.2.3"
+    },
+    "electron-updater": {
+      "semver": "^7.8.6"
+    }
   },
   "build": {
     "appId": "com.thibs.youtubedownloader",
